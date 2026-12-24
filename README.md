@@ -2,6 +2,8 @@
 
 Aplicación para Windows que escribe con estilos de letra Unicode en otros programas (pensada para WhatsApp de escritorio) y trae un catálogo de kaomojis, arte de texto y símbolos para copiar con un clic.
 
+**Página para probarlo en el navegador:** https://max-power-7.github.io/teclado-kaomoji-descargas/
+
 **Descarga directa de la última versión:** https://github.com/Max-Power-7/teclado-kaomoji-descargas/releases/latest/download/TecladoKaomoji.exe
 
 ![Teclado Kaomoji](capturas/estilos.png)
